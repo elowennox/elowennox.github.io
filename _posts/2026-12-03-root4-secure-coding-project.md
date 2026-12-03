@@ -1,7 +1,8 @@
 ---
+layout: post
 title: "ROOT4 - 악성코드 분석 및 시큐어 코딩 프로젝트 (WebShell & SQL Injection)"
-date: 2026-12-03
-categories: [Development]
+date: 2026-12-03 14:42:00 +0900
+categories: [개발]
 tags: [ROOT4, Malware Analysis, Secure Coding, WebShell, SQL Injection, Linux, Docker, PHP, MariaDB]
 ---
 
