@@ -60,7 +60,7 @@ Ubuntu 환경에서 Docker Compose를 이용하여 Apache와 PHP가 동작하는
 
 PHP에서는 PDO(PHP Data Objects)를 사용하여 데이터베이스에 접근하도록 구현하였으며, Docker Volume을 이용하여 데이터베이스의 데이터가 유지되도록 구성하였다.
 
-![ROOT4 프로젝트 구성도](/assets/img/root4 프로젝트 구성도.png)
+![ROOT4 프로젝트 구성도](/assets/img/root4/architecture.png)
 
 GitHub를 이용하여 팀원별로 작성한 소스 코드를 관리하고, 브랜치와 Pull Request를 활용하여 각자 구현한 기능을 하나의 웹 애플리케이션으로 통합하였다.
 
@@ -474,7 +474,7 @@ htmlspecialchars(
 
 ### 8.1 파일 업로드 기능 비교
 
-![파일 업로드 취약점 시큐어 코딩 적용 전후](/assets/img/파일 업로드 취약점 시큐어 코딩 적용 전후)
+![파일 업로드 취약점 시큐어 코딩 적용 전후](/assets/img/root4/upload-result.png)
 
 시큐어 코딩 적용 전에는 이미지 파일뿐만 아니라 PHP 파일도 업로드할 수 있었다.
 
