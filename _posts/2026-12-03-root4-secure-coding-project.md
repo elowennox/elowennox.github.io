@@ -60,7 +60,7 @@ Ubuntu 환경에서 Docker Compose를 이용하여 Apache와 PHP가 동작하는
 
 PHP에서는 PDO(PHP Data Objects)를 사용하여 데이터베이스에 접근하도록 구현하였으며, Docker Volume을 이용하여 데이터베이스의 데이터가 유지되도록 구성하였다.
 
-![ROOT4 프로젝트 구성도](/assets/img/root4/architecture.png)
+![ROOT4 프로젝트 구성도](/assets/img/root4 프로젝트 구성도.png)
 
 GitHub를 이용하여 팀원별로 작성한 소스 코드를 관리하고, 브랜치와 Pull Request를 활용하여 각자 구현한 기능을 하나의 웹 애플리케이션으로 통합하였다.
 
@@ -88,8 +88,6 @@ GitHub를 이용하여 팀원별로 작성한 소스 코드를 관리하고, 브
 ## 4. 웹 애플리케이션 구현
 
 ### 4.1 메인 페이지
-
-![ROOT4 웹 애플리케이션 메인 페이지](/assets/img/root4/main-page.png)
 
 웹사이트는 파일 업로드, 시큐어 코딩 학습, 관리자 기능을 중심으로 구성하였다.
 
@@ -282,8 +280,6 @@ $allowedTypes = [
 
 파일의 확장자만으로 파일의 실제 형식을 판단하는 방식은 충분하지 않기 때문에 여러 단계의 검증을 적용하였다.
 
-![파일 업로드 코드 개선 전후](/assets/img/root4/upload-validation.png)
-
 #### 6.1.3 서버에서 무작위 파일명 생성
 
 기존에는 사용자가 입력한 파일명을 그대로 사용하였지만, 개선된 코드에서는 서버에서 새로운 파일명을 생성하도록 변경하였다.
@@ -307,8 +303,6 @@ $storedName = bin2hex(random_bytes(16))
 파일 크기 또한 1바이트 이상, 최대 5MB 이하로 제한하였다.
 
 이를 통해 비정상적인 파일이나 허용된 크기를 초과하는 파일이 저장되지 않도록 처리하였다.
-
-![파일명 생성 및 파일 크기 검사](/assets/img/root4/upload-filename.png)
 
 #### 6.1.5 개선 전후 비교
 
@@ -369,8 +363,6 @@ if ($user && password_verify($password, $user['password'])) {
 
 인증에 성공하면 세션에 사용자 식별 번호, 아이디, 권한 정보를 저장하도록 하였다.
 
-![로그인 처리 코드 개선 전후](/assets/img/root4/login-before-after.png)
-
 #### 6.2.3 개선 전후 비교
 
 | 항목 | 개선 전 | 개선 후 |
@@ -422,8 +414,6 @@ $result = $stmt->execute([
 사용자 아이디와 비밀번호 해시를 SQL 쿼리에 직접 연결하지 않고 매개변수로 전달하도록 개선하였다.
 
 또한 회원가입 시 중복 아이디를 확인하도록 하였다.
-
-![회원가입 처리 코드 개선 전후](/assets/img/root4/register-before-after.png)
 
 #### 6.3.3 개선 전후 비교
 
@@ -484,7 +474,7 @@ htmlspecialchars(
 
 ### 8.1 파일 업로드 기능 비교
 
-![파일 업로드 취약점 시큐어 코딩 적용 전후](/assets/img/root4/upload-result.png)
+![파일 업로드 취약점 시큐어 코딩 적용 전후](/assets/img/파일 업로드 취약점 시큐어 코딩 적용 전후)
 
 시큐어 코딩 적용 전에는 이미지 파일뿐만 아니라 PHP 파일도 업로드할 수 있었다.
 
